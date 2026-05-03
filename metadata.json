@@ -1,0 +1,6 @@
+{
+  "name": "GasControl Simulator",
+  "description": "An interactive 3D industrial gas control simulation featuring a flare stack, mixing station, and real-time pressure gauges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["3D Visualization", "Real-time Simulation"]
+}
